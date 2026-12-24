@@ -2,12 +2,8 @@
 
 **Real-Time Exercise Posture Detection and Injury Risk Reduction Using Computer Vision**
 
-> **Sharda University - Sharda School of Computing Science and Engineering**  
-> **PBL-2 (CSP-297) - Semester 4th Term- 2502**
-
-**Team 4:**
-- Vansh Bhardwaj (2024182457) - Computer Vision & Backend Development
-- Sehran Fayaz (2024121805) - Frontend Development & System Integration
+> **Sharda University - Sharda School of Computing Science and Engineering**
+> Project for 2nd year
 
 ---
 
